@@ -1,0 +1,391 @@
+GSE48350 — ALZHEIMER'S DISEASE vs CONTROL ANALYSIS REPORT
+Generated : 2026-06-27 13:33:33
+Author    : Louise Monciero
+==============================================================
+
+==============================================================
+  SECTION 1 — DATASET OVERVIEW
+==============================================================
+
+GEO Accession  : GSE48350
+Platform       : Affymetrix Human Genome U133 Plus 2.0 Array (GPL570)
+Data type      : Microarray (log2-normalised intensity)
+Analysis method: limma moderated t-test (appropriate for microarray)
+Tissue         : Post-mortem human brain
+Brain regions  : Hippocampus (HIP), Entorhinal Cortex (EC),
+                 Superior Frontal Cortex (SFG), Post-Central Gyrus (PCG)
+Age range      : 20 – 99 years
+Reference      : Berchtold et al. (2013), PNAS
+
+Total probes on array   : 54675
+Total samples loaded    : 253
+
+==============================================================
+  SECTION 2 — SAMPLE CHARACTERISTICS
+==============================================================
+
+Total samples           : 253
+  Alzheimer's Disease   : 80 (31.6%)
+  Controls              : 173 (68.4%)
+
+Gender distribution (rows=gender, cols=AD/Control):
+        
+         FALSE TRUE
+  female    82   47
+  male      91   33
+
+  AD gender:
+    female    : 47 (58.8%)
+    male      : 33 (41.2%)
+  Control gender:
+    female    : 82 (47.4%)
+    male      : 91 (52.6%)
+
+Age (years) — overall:
+  Min    : 20
+  Max    : 99
+  Mean   : 68.0
+  Median : 76.0
+  SD     : 24.3
+
+Age — AD (n=80):
+  Mean ± SD : 85.4 ± 7.4
+  Median    : 86.0
+  Range     : 60 – 95
+Age — Control (n=173):
+  Mean ± SD : 60.0 ± 25.2
+  Median    : 69.0
+  Range     : 20 – 99
+
+Age groups by condition:
+       
+        AD Control
+  <60    0      80
+  60-74  5      34
+  75-89 43      32
+  90+   32      27
+
+Welch t-test age AD vs Control: t=12.177, df=224.6, p=0.0000
+  → STATISTICALLY significant age difference between groups
+
+Brain region distribution:
+                        
+                         AD Control
+  entorhinal cortex      15      39
+  hippocampus            19      43
+  post-central gyrus     25       0
+  postcentral gyrus       0      43
+  superior frontal gyrus 21      48
+
+Braak stage distribution (AD samples):
+braak_ad
+      I      II     III      IV no info       V    V-VI      VI 
+      2       3      11      19       3      15       4      23 
+
+MMSE (cognitive score, lower = more impaired):
+  AD      — Mean ± SD: 13.3 ± 7.8  (range 0–27)
+  Control — Mean ± SD: NaN ± NA  (range Inf–-Inf)
+
+APOE genotype distribution:
+     
+      AD Control
+  2,4  3       0
+  3,3 27       0
+  3,4 32       0
+  4,4 18       0
+
+==============================================================
+  SECTION 2 — SAMPLE CHARACTERISTICS
+==============================================================
+
+Total samples           : 253
+  Alzheimer's Disease   : 80 (31.6%)
+  Controls              : 173 (68.4%)
+
+Gender distribution (rows=gender, cols=AD/Control):
+        
+         FALSE TRUE
+  female    82   47
+  male      91   33
+
+  AD gender:
+    female    : 47 (58.8%)
+    male      : 33 (41.2%)
+  Control gender:
+    female    : 82 (47.4%)
+    male      : 91 (52.6%)
+
+Age (years) — overall:
+  Min    : 20
+  Max    : 99
+  Mean   : 68.0
+  Median : 76.0
+  SD     : 24.3
+
+Age — AD (n=80):
+  Mean ± SD : 85.4 ± 7.4
+  Median    : 86.0
+  Range     : 60 – 95
+Age — Control (n=173):
+  Mean ± SD : 60.0 ± 25.2
+  Median    : 69.0
+  Range     : 20 – 99
+
+Age groups by condition:
+       
+        AD Control
+  <60    0      80
+  60-74  5      34
+  75-89 43      32
+  90+   32      27
+
+Welch t-test age AD vs Control: t=12.177, df=224.6, p=0.0000
+  → STATISTICALLY significant age difference between groups
+
+Brain region distribution:
+                        
+                         AD Control
+  entorhinal cortex      15      39
+  hippocampus            19      43
+  post-central gyrus     25       0
+  postcentral gyrus       0      43
+  superior frontal gyrus 21      48
+
+Braak stage distribution (AD samples):
+braak_ad
+      I      II     III      IV no info       V    V-VI      VI 
+      2       3      11      19       3      15       4      23 
+
+MMSE (cognitive score, lower = more impaired):
+  AD      — Mean ± SD: 13.3 ± 7.8  (range 0–27)
+  Control — Mean ± SD: NaN ± NA  (range Inf–-Inf)
+
+APOE genotype distribution:
+     
+      AD Control
+  2,4  3       0
+  3,3 27       0
+  3,4 32       0
+  4,4 18       0
+
+==============================================================
+  SECTION 3 — PROBE ANNOTATION
+==============================================================
+
+Total probes on array               : 54675
+Probes with valid gene symbol        : 21358 (39.1%)
+Unique genes after probe collapsing  : 21358
+  Strategy: per gene, keep probe with highest mean expression
+
+Expression intensity (log2 scale) — all genes/samples:
+  Global mean : 1.020
+  Global SD   : 2.380
+  Global min  : 0.010
+  Global max  : 1438.763
+
+==============================================================
+  SECTION 4 — DIFFERENTIAL EXPRESSION (limma)
+==============================================================
+
+Model: ~ brain_region + condition
+Contrast: AD vs Control (reference level = Control)
+Multiple testing correction: Benjamini-Hochberg (FDR)
+Significance thresholds: FDR < 0.05 AND |log2FC| > 0.5
+
+Total genes tested               : 21358
+Significant at FDR < 0.05        : 6531 (30.58%)
+DEGs (FDR<0.05 & |log2FC|>0.5)   : 596
+  Upregulated in AD              : 316
+  Downregulated in AD            : 280
+  Not significant                : 20762
+
+Top 20 most significant DEGs (sorted by FDR):
+  Gene             log2FC  AveExpr        FDR    Dir
+----------------------------------------------------
+  ANKIB1          +34.965   11.481   1.99e-89     UP
+  ZNF621           +8.077    3.474   1.24e-63     UP
+  SLC25A46        +10.105    4.571   2.08e-57     UP
+  LINC03007        -0.587    0.824   1.02e-53   DOWN
+  RAE1             -5.969    4.888   7.20e-51   DOWN
+  LINC02987        -1.847    2.302   3.49e-39   DOWN
+  RPLP2P1          -0.795    1.250   2.30e-28   DOWN
+  LPAR4            +1.684    1.912   3.01e-11     UP
+  XIST           +186.179   96.405   3.18e-11     UP
+  CYP2A7P1         -0.527    1.168   6.25e-09   DOWN
+  ARHGEF7          +0.708    1.282   1.51e-08     UP
+  LTBP1            +0.577    1.236   7.37e-08     UP
+  ZFP36L1          +1.015    1.386   7.65e-08     UP
+  GLIS3            +0.763    1.286   2.81e-07     UP
+  TAC1             +6.557    3.230   2.81e-07     UP
+  VCAN             +0.838    1.443   3.03e-07     UP
+  PAX6             +0.585    1.214   3.54e-07     UP
+  NUTM2A-AS1       +0.684    1.300   4.63e-07     UP
+  ITPRID2          +0.686    1.398   5.48e-07     UP
+  DST              +1.728    2.081   5.57e-07     UP
+
+log2FC distribution among DEGs:
+  UP   — mean: +1.726  max: +186.179
+  DOWN — mean: -0.729  min: -5.969
+
+==============================================================
+  SECTION 5 — PCA SUMMARY
+==============================================================
+
+PCA performed on top 500 most-variable genes (log2 intensity, scaled).
+PC1 explains 16.3% of variance
+PC2 explains 10.5% of variance
+PC3 explains 10.1% of variance
+Cumulative PC1+PC2+PC3: 36.9%
+
+Interpretation note:
+  If PC1/PC2 separate samples primarily by Brain Region rather than AD/Control,
+  this confirms that regional transcriptomic differences dominate variance.
+  Brain region was included as covariate in the limma model to adjust for this.
+
+Gene sets for enrichment — UP: 316 | DOWN: 280 | Universe: 21358
+
+GO-BP enriched terms — Upregulated in AD: 375 significant terms
+Top 10 GO-BP terms (UP):
+   1. positive regulation of cytokine production         FDR=4.79e-09  GeneRatio=34/274
+   2. positive regulation of tumor necrosis factor super FDR=2.41e-05  GeneRatio=13/274
+   3. tumor necrosis factor superfamily cytokine product FDR=2.41e-05  GeneRatio=16/274
+   4. regulation of tumor necrosis factor superfamily cy FDR=2.41e-05  GeneRatio=16/274
+   5. regulation of leukocyte differentiation            FDR=2.41e-05  GeneRatio=22/274
+   6. antigen processing and presentation of peptide ant FDR=3.14e-05  GeneRatio=8/274
+   7. immune response-activating signaling pathway       FDR=3.44e-05  GeneRatio=27/274
+   8. antigen processing and presentation of peptide or  FDR=3.88e-05  GeneRatio=8/274
+   9. positive regulation of leukocyte differentiation   FDR=4.06e-05  GeneRatio=16/274
+  10. positive regulation of hemopoiesis                 FDR=4.06e-05  GeneRatio=16/274
+
+GO-BP enriched terms — Downregulated in AD: 221 significant terms
+Top 10 GO-BP terms (DOWN):
+   1. regulation of membrane potential                   FDR=1.63e-16  GeneRatio=40/243
+   2. modulation of chemical synaptic transmission       FDR=4.33e-10  GeneRatio=33/243
+   3. regulation of trans-synaptic signaling             FDR=4.33e-10  GeneRatio=33/243
+   4. action potential                                   FDR=7.99e-09  GeneRatio=19/243
+   5. glutamate receptor signaling pathway               FDR=2.51e-07  GeneRatio=11/243
+   6. regulation of transmembrane transport              FDR=1.32e-06  GeneRatio=26/243
+   7. regulation of postsynaptic membrane potential      FDR=2.19e-06  GeneRatio=15/243
+   8. learning or memory                                 FDR=2.60e-06  GeneRatio=20/243
+   9. vesicle-mediated transport in synapse              FDR=2.80e-06  GeneRatio=19/243
+  10. gamma-aminobutyric acid signaling pathway          FDR=2.80e-06  GeneRatio=8/243
+
+KEGG pathways — Upregulated in AD: 31 significant pathways
+Top 10 KEGG pathways (UP):
+   1. Staphylococcus aureus infection               FDR=1.88e-07
+   2. Leishmaniasis                                 FDR=2.18e-05
+   3. Inflammatory bowel disease                    FDR=3.28e-05
+   4. Rheumatoid arthritis                          FDR=7.36e-05
+   5. Tuberculosis                                  FDR=9.65e-05
+   6. Hematopoietic cell lineage                    FDR=1.05e-04
+   7. Viral myocarditis                             FDR=1.97e-04
+   8. Phagocytosis                                  FDR=2.05e-04
+   9. Intestinal immune network for IgA production  FDR=8.48e-04
+  10. Toll-like receptor signaling pathway          FDR=8.53e-04
+
+KEGG pathways — Upregulated in AD: 31 significant pathways
+Top 10 KEGG pathways (UP):
+   1. Staphylococcus aureus infection               FDR=1.88e-07
+   2. Leishmaniasis                                 FDR=2.18e-05
+   3. Inflammatory bowel disease                    FDR=3.28e-05
+   4. Rheumatoid arthritis                          FDR=7.36e-05
+   5. Tuberculosis                                  FDR=9.65e-05
+   6. Hematopoietic cell lineage                    FDR=1.05e-04
+   7. Viral myocarditis                             FDR=1.97e-04
+   8. Phagocytosis                                  FDR=2.05e-04
+   9. Intestinal immune network for IgA production  FDR=8.48e-04
+  10. Toll-like receptor signaling pathway          FDR=8.53e-04
+
+KEGG pathways — Upregulated in AD: 31 significant pathways
+Top 10 KEGG pathways (UP):
+   1. Staphylococcus aureus infection               FDR=1.88e-07
+   2. Leishmaniasis                                 FDR=2.18e-05
+   3. Inflammatory bowel disease                    FDR=3.28e-05
+   4. Rheumatoid arthritis                          FDR=7.36e-05
+   5. Tuberculosis                                  FDR=9.65e-05
+   6. Hematopoietic cell lineage                    FDR=1.05e-04
+   7. Viral myocarditis                             FDR=1.97e-04
+   8. Phagocytosis                                  FDR=2.05e-04
+   9. Intestinal immune network for IgA production  FDR=8.48e-04
+  10. Toll-like receptor signaling pathway          FDR=8.53e-04
+
+KEGG pathways — Downregulated in AD: 40 significant pathways
+Top 10 KEGG pathways (DOWN):
+   1. Neuroactive ligand-receptor interaction       FDR=2.42e-12
+   2. Neuroactive ligand signaling                  FDR=6.85e-12
+   3. Retrograde endocannabinoid signaling          FDR=8.78e-12
+   4. Glutamatergic synapse                         FDR=2.00e-08
+   5. Nicotine addiction                            FDR=2.51e-08
+   6. Morphine addiction                            FDR=7.31e-08
+   7. Hormone signaling                             FDR=3.65e-07
+   8. GABAergic synapse                             FDR=4.62e-07
+   9. Long-term potentiation                        FDR=2.79e-06
+  10. Oxytocin signaling pathway                    FDR=3.41e-06
+
+GO-BP enriched terms — Downregulated in AD: 221 significant terms
+Top 10 GO-BP terms (DOWN):
+   1. regulation of membrane potential                   FDR=1.63e-16  GeneRatio=40/243
+   2. modulation of chemical synaptic transmission       FDR=4.33e-10  GeneRatio=33/243
+   3. regulation of trans-synaptic signaling             FDR=4.33e-10  GeneRatio=33/243
+   4. action potential                                   FDR=7.99e-09  GeneRatio=19/243
+   5. glutamate receptor signaling pathway               FDR=2.51e-07  GeneRatio=11/243
+   6. regulation of transmembrane transport              FDR=1.32e-06  GeneRatio=26/243
+   7. regulation of postsynaptic membrane potential      FDR=2.19e-06  GeneRatio=15/243
+   8. learning or memory                                 FDR=2.60e-06  GeneRatio=20/243
+   9. vesicle-mediated transport in synapse              FDR=2.80e-06  GeneRatio=19/243
+  10. gamma-aminobutyric acid signaling pathway          FDR=2.80e-06  GeneRatio=8/243
+
+GO-BP enriched terms — Downregulated in AD: 221 significant terms
+Top 10 GO-BP terms (DOWN):
+   1. regulation of membrane potential                   FDR=1.63e-16  GeneRatio=40/243
+   2. modulation of chemical synaptic transmission       FDR=4.33e-10  GeneRatio=33/243
+   3. regulation of trans-synaptic signaling             FDR=4.33e-10  GeneRatio=33/243
+   4. action potential                                   FDR=7.99e-09  GeneRatio=19/243
+   5. glutamate receptor signaling pathway               FDR=2.51e-07  GeneRatio=11/243
+   6. regulation of transmembrane transport              FDR=1.32e-06  GeneRatio=26/243
+   7. regulation of postsynaptic membrane potential      FDR=2.19e-06  GeneRatio=15/243
+   8. learning or memory                                 FDR=2.60e-06  GeneRatio=20/243
+   9. vesicle-mediated transport in synapse              FDR=2.80e-06  GeneRatio=19/243
+  10. gamma-aminobutyric acid signaling pathway          FDR=2.80e-06  GeneRatio=8/243
+
+==============================================================
+  SECTION 7 — AGE AND SEX COVARIATE ANALYSIS
+==============================================================
+
+Rationale:
+  Age is the primary risk factor for sporadic AD. If AD patients are
+  significantly older than controls, top DEGs may partly reflect normal
+  ageing rather than disease-specific transcriptional changes.
+  Sex differences in brain gene expression are also documented,
+  particularly for X-linked and hormonal regulation genes.
+
+Age-expression Pearson correlations for top 6 DEGs (by condition):
+  Gene               r(AD)     p(AD)   r(Ctrl)   p(Ctrl)
+--------------------------------------------------------
+  ANKIB1            -0.393    0.0003    -0.079    0.3011
+  ZNF621            -0.332    0.0026    +0.281    0.0002
+  SLC25A46          +0.049    0.6655    -0.357    0.0000
+  LINC03007         +0.241    0.0314    -0.208    0.0061
+  RAE1              +0.023    0.8379    -0.318    0.0000
+  LINC02987         +0.104    0.3587    -0.066    0.3879
+
+Interpretation guide:
+  |r| > 0.3, p < 0.05 in both conditions → likely age-driven confound
+  Significant only in AD → AD-specific age interaction
+  Non-significant in both → likely genuine disease signal
+
+Sex-stratified differential expression (exploratory, same model):
+  MALE (n=124: 33 AD, 91 Control):
+    UP   in AD: 116 | DOWN in AD: 15
+  FEMALE (n=129: 47 AD, 82 Control):
+    UP   in AD: 267 | DOWN in AD: 368
+
+==============================================================
+  SECTION 8 — OUTPUT FILE INVENTORY
+==============================================================
+
+  Figure1_PCA.png                               167.6 KB
+  Figure1_Volcano.png                           199.5 KB
+  Figure10_Demographics.png                     432.9 KB
+  Figure11_Age_Expression.png                   798.8 KB
+  Figure12_TopDEG_AgeQuintile.png               97.2 KB

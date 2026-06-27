@@ -1,0 +1,254 @@
+"AD","age","age_num","gender","geo_accession","type","brain_region","source_name_ch1","braak_stage","individual","mmse","apoe_genotype"
+FALSE,"91",91,"female","GSM300166","RNA","postcentral gyrus","brain, postcentral gyrus, female, 91 years",NA,"10, C",NA,NA
+FALSE,"91",91,"female","GSM300167","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 91 years",NA,"10, C",NA,NA
+FALSE,"96",96,"female","GSM300168","RNA","hippocampus","brain, hippocampus, female, 96 years",NA,"105, C",NA,NA
+FALSE,"82",82,"male","GSM300169","RNA","hippocampus","brain, hippocampus, male, 82 years",NA,"106, C",NA,NA
+FALSE,"84",84,"male","GSM300170","RNA","hippocampus","brain, hippocampus, male, 84 years",NA,"108, C",NA,NA
+FALSE,"87",87,"female","GSM300171","RNA","hippocampus","brain, hippocampus, female, 87 years",NA,"109, C",NA,NA
+FALSE,"82",82,"female","GSM300172","RNA","hippocampus","brain, hippocampus, female, 82 years",NA,"111, C",NA,NA
+FALSE,"45",45,"male","GSM300173","RNA","entorhinal cortex","brain, entorhinal cortex, male, 45 years",NA,"12, AA",NA,NA
+FALSE,"45",45,"male","GSM300174","RNA","hippocampus","brain, hippocampus, male, 45 years",NA,"12, AA",NA,NA
+FALSE,"45",45,"male","GSM300175","RNA","postcentral gyrus","brain, postcentral gyrus, male, 45 years",NA,"12, AA",NA,NA
+FALSE,"45",45,"male","GSM300176","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 45 years",NA,"12, AA",NA,NA
+FALSE,"95",95,"male","GSM300177","RNA","entorhinal cortex","brain, entorhinal cortex, male, 95 years",NA,"14, C",NA,NA
+FALSE,"95",95,"male","GSM300178","RNA","hippocampus","brain, hippocampus, male, 95 years",NA,"14, C",NA,NA
+FALSE,"95",95,"male","GSM300179","RNA","postcentral gyrus","brain, postcentral gyrus, male, 95 years",NA,"14, C",NA,NA
+FALSE,"95",95,"male","GSM300180","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 95 years",NA,"14, C",NA,NA
+FALSE,"80",80,"male","GSM300181","RNA","entorhinal cortex","brain, entorhinal cortex, male, 80 years",NA,"15, C",NA,NA
+FALSE,"80",80,"male","GSM300182","RNA","hippocampus","brain, hippocampus, male, 80 years",NA,"15, C",NA,NA
+FALSE,"80",80,"male","GSM300183","RNA","postcentral gyrus","brain, postcentral gyrus, male, 80 years",NA,"15, C",NA,NA
+FALSE,"91",91,"male","GSM300185","RNA","hippocampus","brain, hippocampus, male, 91 years",NA,"16-07, C",NA,NA
+FALSE,"45",45,"female","GSM300186","RNA","entorhinal cortex","brain, entorhinal cortex, female, 45 years",NA,"17, C",NA,NA
+FALSE,"45",45,"female","GSM300187","RNA","hippocampus","brain, hippocampus, female, 45 years",NA,"17, C",NA,NA
+FALSE,"45",45,"female","GSM300188","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 45 years",NA,"17, C",NA,NA
+FALSE,"74",74,"female","GSM300189","RNA","entorhinal cortex","brain, entorhinal cortex, female, 74 years",NA,"18, C",NA,NA
+FALSE,"74",74,"female","GSM300190","RNA","hippocampus","brain, hippocampus, female, 74 years",NA,"18, C",NA,NA
+FALSE,"74",74,"female","GSM300191","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 74 years",NA,"18, C",NA,NA
+FALSE,"99",99,"female","GSM300192","RNA","entorhinal cortex","brain, entorhinal cortex, female, 99 years",NA,"2, C",NA,NA
+FALSE,"99",99,"female","GSM300193","RNA","hippocampus","brain, hippocampus, female, 99 years",NA,"2, C",NA,NA
+FALSE,"99",99,"female","GSM300194","RNA","postcentral gyrus","brain, postcentral gyrus, female, 99 years",NA,"2, C",NA,NA
+FALSE,"99",99,"female","GSM300195","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 99 years",NA,"2, C",NA,NA
+FALSE,"74",74,"female","GSM300196","RNA","entorhinal cortex","brain, entorhinal cortex, female, 74 years",NA,"21, C",NA,NA
+FALSE,"74",74,"female","GSM300197","RNA","hippocampus","brain, hippocampus, female, 74 years",NA,"21, C",NA,NA
+FALSE,"74",74,"female","GSM300198","RNA","postcentral gyrus","brain, postcentral gyrus, female, 74 years",NA,"21, C",NA,NA
+FALSE,"74",74,"female","GSM300199","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 74 years",NA,"21, C",NA,NA
+FALSE,"92",92,"female","GSM300200","RNA","postcentral gyrus","brain, postcentral gyrus, female, 92 years",NA,"26, C",NA,NA
+FALSE,"92",92,"female","GSM300201","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 92 years",NA,"26, C",NA,NA
+FALSE,"91",91,"female","GSM300202","RNA","postcentral gyrus","brain, postcentral gyrus, female, 91 years",NA,"27, C",NA,NA
+FALSE,"91",91,"female","GSM300203","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 91 years",NA,"27, C",NA,NA
+FALSE,"83",83,"male","GSM300204","RNA","entorhinal cortex","brain, entorhinal cortex, male, 83 years",NA,"28, C",NA,NA
+FALSE,"83",83,"male","GSM300205","RNA","hippocampus","brain, hippocampus, male, 83 years",NA,"28, C",NA,NA
+FALSE,"83",83,"male","GSM300206","RNA","postcentral gyrus","brain, postcentral gyrus, male, 83 years",NA,"28, C",NA,NA
+FALSE,"83",83,"male","GSM300207","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 83 years",NA,"28, C",NA,NA
+FALSE,"28",28,"male","GSM300208","RNA","entorhinal cortex","brain, entorhinal cortex, male, 28 years",NA,"29, C",NA,NA
+FALSE,"28",28,"male","GSM300209","RNA","hippocampus","brain, hippocampus, male, 28 years",NA,"29, C",NA,NA
+FALSE,"28",28,"male","GSM300210","RNA","postcentral gyrus","brain, postcentral gyrus, male, 28 years",NA,"29, C",NA,NA
+FALSE,"28",28,"male","GSM300211","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 28 years",NA,"29, C",NA,NA
+FALSE,"74",74,"female","GSM300212","RNA","postcentral gyrus","brain, postcentral gyrus, female, 74 years",NA,"30, C",NA,NA
+FALSE,"74",74,"female","GSM300213","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 74 years",NA,"30, C",NA,NA
+FALSE,"97",97,"male","GSM300214","RNA","entorhinal cortex","brain, entorhinal cortex, male, 97 years",NA,"34, C",NA,NA
+FALSE,"97",97,"male","GSM300215","RNA","hippocampus","brain, hippocampus, male, 97 years",NA,"34, C",NA,NA
+FALSE,"97",97,"male","GSM300216","RNA","postcentral gyrus","brain, postcentral gyrus, male, 97 years",NA,"34, C",NA,NA
+FALSE,"97",97,"male","GSM300217","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 97 years",NA,"34, C",NA,NA
+FALSE,"34",34,"female","GSM300218","RNA","entorhinal cortex","brain, entorhinal cortex, female, 34 years",NA,"35, AA",NA,NA
+FALSE,"34",34,"female","GSM300219","RNA","hippocampus","brain, hippocampus, female, 34 years",NA,"35, AA",NA,NA
+FALSE,"34",34,"female","GSM300220","RNA","postcentral gyrus","brain, postcentral gyrus, female, 34 years",NA,"35, AA",NA,NA
+FALSE,"34",34,"female","GSM300221","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 34 years",NA,"35, AA",NA,NA
+FALSE,"74",74,"female","GSM300222","RNA","entorhinal cortex","brain, entorhinal cortex, female, 74 years",NA,"38, C",NA,NA
+FALSE,"74",74,"female","GSM300223","RNA","hippocampus","brain, hippocampus, female, 74 years",NA,"38, C",NA,NA
+FALSE,"74",74,"female","GSM300224","RNA","postcentral gyrus","brain, postcentral gyrus, female, 74 years",NA,"38, C",NA,NA
+FALSE,"74",74,"female","GSM300225","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 74 years",NA,"38, C",NA,NA
+FALSE,"90",90,"female","GSM300226","RNA","postcentral gyrus","brain, postcentral gyrus, female, 90 years",NA,"40, C",NA,NA
+FALSE,"91",91,"female","GSM300227","RNA","hippocampus","brain, hippocampus, female, 91 years",NA,"40-04, C",NA,NA
+FALSE,"44",44,"female","GSM300228","RNA","entorhinal cortex","brain, entorhinal cortex, female, 44 years",NA,"42, C",NA,NA
+FALSE,"44",44,"female","GSM300229","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 44 years",NA,"42, C",NA,NA
+FALSE,"37",37,"female","GSM300230","RNA","entorhinal cortex","brain, entorhinal cortex, female, 37 years",NA,"45, C",NA,NA
+FALSE,"37",37,"female","GSM300231","RNA","hippocampus","brain, hippocampus, female, 37 years",NA,"45, C",NA,NA
+FALSE,"37",37,"female","GSM300232","RNA","postcentral gyrus","brain, postcentral gyrus, female, 37 years",NA,"45, C",NA,NA
+FALSE,"37",37,"female","GSM300233","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 37 years",NA,"45, C",NA,NA
+FALSE,"85",85,"male","GSM300234","RNA","entorhinal cortex","brain, entorhinal cortex, male, 85 years",NA,"46, C",NA,NA
+FALSE,"85",85,"male","GSM300235","RNA","hippocampus","brain, hippocampus, male, 85 years",NA,"46, C",NA,NA
+FALSE,"85",85,"male","GSM300236","RNA","postcentral gyrus","brain, postcentral gyrus, male, 85 years",NA,"46, C",NA,NA
+FALSE,"85",85,"male","GSM300237","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 85 years",NA,"46, C",NA,NA
+FALSE,"70",70,"female","GSM300238","RNA","entorhinal cortex","brain, entorhinal cortex, female, 70 years",NA,"47, C",NA,NA
+FALSE,"70",70,"female","GSM300239","RNA","hippocampus","brain, hippocampus, female, 70 years",NA,"47, C",NA,NA
+FALSE,"70",70,"female","GSM300240","RNA","postcentral gyrus","brain, postcentral gyrus, female, 70 years",NA,"47, C",NA,NA
+FALSE,"70",70,"female","GSM300241","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 70 years",NA,"47, C",NA,NA
+FALSE,"64",64,"female","GSM300242","RNA","entorhinal cortex","brain, entorhinal cortex, female, 64 years",NA,"52, C",NA,NA
+FALSE,"64",64,"female","GSM300243","RNA","hippocampus","brain, hippocampus, female, 64 years",NA,"52, C",NA,NA
+FALSE,"64",64,"female","GSM300244","RNA","postcentral gyrus","brain, postcentral gyrus, female, 64 years",NA,"52, C",NA,NA
+FALSE,"64",64,"female","GSM300245","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 64 years",NA,"52, C",NA,NA
+FALSE,"70",70,"male","GSM300246","RNA","postcentral gyrus","brain, postcentral gyrus, male, 70 years",NA,"53, C",NA,NA
+FALSE,"70",70,"male","GSM300247","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 70 years",NA,"53, C",NA,NA
+FALSE,"85",85,"female","GSM300248","RNA","entorhinal cortex","brain, entorhinal cortex, female, 85 years",NA,"54, C",NA,NA
+FALSE,"85",85,"female","GSM300249","RNA","postcentral gyrus","brain, postcentral gyrus, female, 85 years",NA,"54, C",NA,NA
+FALSE,"85",85,"female","GSM300250","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 85 years",NA,"54, C",NA,NA
+FALSE,"91",91,"female","GSM300251","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 91 years",NA,"59, C",NA,NA
+FALSE,"21",21,"male","GSM300252","RNA","entorhinal cortex","brain, entorhinal cortex, male, 21 years",NA,"66, C",NA,NA
+FALSE,"21",21,"male","GSM300253","RNA","postcentral gyrus","brain, postcentral gyrus, male, 21 years",NA,"66, C",NA,NA
+FALSE,"21",21,"male","GSM300254","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 21 years",NA,"66, C",NA,NA
+FALSE,"69",69,"male","GSM300255","RNA","hippocampus","brain, hippocampus, male, 69 years",NA,"67, C",NA,NA
+FALSE,"69",69,"male","GSM300256","RNA","postcentral gyrus","brain, postcentral gyrus, male, 69 years",NA,"67, C",NA,NA
+FALSE,"40",40,"male","GSM300258","RNA","entorhinal cortex","brain, entorhinal cortex, male, 40 years",NA,"68, C",NA,NA
+FALSE,"40",40,"male","GSM300259","RNA","postcentral gyrus","brain, postcentral gyrus, male, 40 years",NA,"68, C",NA,NA
+FALSE,"40",40,"male","GSM300260","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 40 years",NA,"68, C",NA,NA
+FALSE,"52",52,"male","GSM300261","RNA","entorhinal cortex","brain, entorhinal cortex, male, 52 years",NA,"71, C",NA,NA
+FALSE,"52",52,"male","GSM300262","RNA","hippocampus","brain, hippocampus, male, 52 years",NA,"71, C",NA,NA
+FALSE,"52",52,"male","GSM300263","RNA","postcentral gyrus","brain, postcentral gyrus, male, 52 years",NA,"71, C",NA,NA
+FALSE,"52",52,"male","GSM300264","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 52 years",NA,"71, C",NA,NA
+FALSE,"75",75,"male","GSM300265","RNA","postcentral gyrus","brain, postcentral gyrus, male, 75 years",NA,"72, C",NA,NA
+FALSE,"75",75,"male","GSM300266","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 75 years",NA,"72, C",NA,NA
+FALSE,"86",86,"male","GSM300267","RNA","entorhinal cortex","brain, entorhinal cortex, male, 86 years",NA,"73, C",NA,NA
+FALSE,"86",86,"male","GSM300268","RNA","hippocampus","brain, hippocampus, male, 86 years",NA,"73, C",NA,NA
+FALSE,"86",86,"male","GSM300269","RNA","postcentral gyrus","brain, postcentral gyrus, male, 86 years",NA,"73, C",NA,NA
+FALSE,"86",86,"male","GSM300270","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 86 years",NA,"73, C",NA,NA
+FALSE,"26",26,"female","GSM300271","RNA","entorhinal cortex","brain, entorhinal cortex, female, 26 years",NA,"76, C",NA,NA
+FALSE,"26",26,"female","GSM300272","RNA","hippocampus","brain, hippocampus, female, 26 years",NA,"76, C",NA,NA
+FALSE,"26",26,"female","GSM300273","RNA","postcentral gyrus","brain, postcentral gyrus, female, 26 years",NA,"76, C",NA,NA
+FALSE,"26",26,"female","GSM300274","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 26 years",NA,"76, C",NA,NA
+FALSE,"20",20,"male","GSM300275","RNA","entorhinal cortex","brain, entorhinal cortex, male, 20 years",NA,"77, C",NA,NA
+FALSE,"20",20,"male","GSM300276","RNA","hippocampus","brain, hippocampus, male, 20 years",NA,"77, C",NA,NA
+FALSE,"20",20,"male","GSM300277","RNA","postcentral gyrus","brain, postcentral gyrus, male, 20 years",NA,"77, C",NA,NA
+FALSE,"20",20,"male","GSM300278","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 20 years",NA,"77, C",NA,NA
+FALSE,"20",20,"male","GSM300279","RNA","entorhinal cortex","brain, entorhinal cortex, male, 20 years",NA,"78, C",NA,NA
+FALSE,"20",20,"male","GSM300280","RNA","hippocampus","brain, hippocampus, male, 20 years",NA,"78, C",NA,NA
+FALSE,"20",20,"male","GSM300281","RNA","postcentral gyrus","brain, postcentral gyrus, male, 20 years",NA,"78, C",NA,NA
+FALSE,"20",20,"male","GSM300282","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 20 years",NA,"78, C",NA,NA
+FALSE,"36",36,"female","GSM300283","RNA","postcentral gyrus","brain, postcentral gyrus, female, 36 years",NA,"79, AA",NA,NA
+FALSE,"36",36,"female","GSM300284","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 36 years",NA,"79, AA",NA,NA
+FALSE,"69",69,"male","GSM300285","RNA","entorhinal cortex","brain, entorhinal cortex, male, 69 years",NA,"8, C",NA,NA
+FALSE,"69",69,"male","GSM300286","RNA","hippocampus","brain, hippocampus, male, 69 years",NA,"8, C",NA,NA
+FALSE,"69",69,"male","GSM300287","RNA","postcentral gyrus","brain, postcentral gyrus, male, 69 years",NA,"8, C",NA,NA
+FALSE,"69",69,"male","GSM300288","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 69 years",NA,"8, C",NA,NA
+FALSE,"44",44,"female","GSM300289","RNA","entorhinal cortex","brain, entorhinal cortex, female, 44 years",NA,"80, AA",NA,NA
+FALSE,"44",44,"female","GSM300290","RNA","hippocampus","brain, hippocampus, female, 44 years",NA,"80, AA",NA,NA
+FALSE,"44",44,"female","GSM300291","RNA","postcentral gyrus","brain, postcentral gyrus, female, 44 years",NA,"80, AA",NA,NA
+FALSE,"44",44,"female","GSM300292","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 44 years",NA,"80, AA",NA,NA
+FALSE,"48",48,"female","GSM300293","RNA","entorhinal cortex","brain, entorhinal cortex, female, 48 years",NA,"81, AA",NA,NA
+FALSE,"48",48,"female","GSM300294","RNA","hippocampus","brain, hippocampus, female, 48 years",NA,"81, AA",NA,NA
+FALSE,"48",48,"female","GSM300295","RNA","postcentral gyrus","brain, postcentral gyrus, female, 48 years",NA,"81, AA",NA,NA
+FALSE,"48",48,"female","GSM300296","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 48 years",NA,"81, AA",NA,NA
+FALSE,"30",30,"female","GSM300297","RNA","entorhinal cortex","brain, entorhinal cortex, female, 30 years",NA,"82, AA",NA,NA
+FALSE,"30",30,"female","GSM300298","RNA","hippocampus","brain, hippocampus, female, 30 years",NA,"82, AA",NA,NA
+FALSE,"30",30,"female","GSM300299","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 30 years",NA,"82, AA",NA,NA
+FALSE,"20",20,"male","GSM300300","RNA","entorhinal cortex","brain, entorhinal cortex, male, 20 years",NA,"83, C",NA,NA
+FALSE,"20",20,"male","GSM300301","RNA","hippocampus","brain, hippocampus, male, 20 years",NA,"83, C",NA,NA
+FALSE,"20",20,"male","GSM300302","RNA","postcentral gyrus","brain, postcentral gyrus, male, 20 years",NA,"83, C",NA,NA
+FALSE,"20",20,"male","GSM300303","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 20 years",NA,"83, C",NA,NA
+FALSE,"33",33,"male","GSM300304","RNA","entorhinal cortex","brain, entorhinal cortex, male, 33 years",NA,"84, AA",NA,NA
+FALSE,"33",33,"male","GSM300305","RNA","hippocampus","brain, hippocampus, male, 33 years",NA,"84, AA",NA,NA
+FALSE,"33",33,"male","GSM300306","RNA","postcentral gyrus","brain, postcentral gyrus, male, 33 years",NA,"84, AA",NA,NA
+FALSE,"33",33,"male","GSM300307","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 33 years",NA,"84, AA",NA,NA
+FALSE,"22",22,"male","GSM300308","RNA","entorhinal cortex","brain, entorhinal cortex, male, 22 years",NA,"85, C",NA,NA
+FALSE,"22",22,"male","GSM300309","RNA","hippocampus","brain, hippocampus, male, 22 years",NA,"85, C",NA,NA
+FALSE,"22",22,"male","GSM300310","RNA","postcentral gyrus","brain, postcentral gyrus, male, 22 years",NA,"85, C",NA,NA
+FALSE,"22",22,"male","GSM300311","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 22 years",NA,"85, C",NA,NA
+FALSE,"42",42,"male","GSM300312","RNA","entorhinal cortex","brain, entorhinal cortex, male, 42 years",NA,"86, AA",NA,NA
+FALSE,"42",42,"male","GSM300313","RNA","hippocampus","brain, hippocampus, male, 42 years",NA,"86, AA",NA,NA
+FALSE,"42",42,"male","GSM300314","RNA","postcentral gyrus","brain, postcentral gyrus, male, 42 years",NA,"86, AA",NA,NA
+FALSE,"42",42,"male","GSM300315","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 42 years",NA,"86, AA",NA,NA
+FALSE,"45",45,"male","GSM300316","RNA","entorhinal cortex","brain, entorhinal cortex, male, 45 years",NA,"87, C",NA,NA
+FALSE,"45",45,"male","GSM300317","RNA","hippocampus","brain, hippocampus, male, 45 years",NA,"87, C",NA,NA
+FALSE,"45",45,"male","GSM300318","RNA","postcentral gyrus","brain, postcentral gyrus, male, 45 years",NA,"87, C",NA,NA
+FALSE,"45",45,"male","GSM300319","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 45 years",NA,"87, C",NA,NA
+FALSE,"47",47,"female","GSM300320","RNA","entorhinal cortex","brain, entorhinal cortex, female, 47 years",NA,"88, AA",NA,NA
+FALSE,"47",47,"female","GSM300321","RNA","hippocampus","brain, hippocampus, female, 47 years",NA,"88, AA",NA,NA
+FALSE,"47",47,"female","GSM300322","RNA","postcentral gyrus","brain, postcentral gyrus, female, 47 years",NA,"88, AA",NA,NA
+FALSE,"47",47,"female","GSM300323","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 47 years",NA,"88, AA",NA,NA
+FALSE,"69",69,"male","GSM300324","RNA","entorhinal cortex","brain, entorhinal cortex, male, 69 years",NA,"93, C",NA,NA
+FALSE,"69",69,"male","GSM300325","RNA","hippocampus","brain, hippocampus, male, 69 years",NA,"93, C",NA,NA
+FALSE,"69",69,"male","GSM300326","RNA","postcentral gyrus","brain, postcentral gyrus, male, 69 years",NA,"93, C",NA,NA
+FALSE,"69",69,"male","GSM300327","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 69 years",NA,"93, C",NA,NA
+FALSE,"91",91,"female","GSM300328","RNA","entorhinal cortex","brain, entorhinal cortex, female, 91 years",NA,"94, C",NA,NA
+FALSE,"91",91,"female","GSM300329","RNA","hippocampus","brain, hippocampus, female, 91 years",NA,"94, C",NA,NA
+FALSE,"91",91,"female","GSM300330","RNA","postcentral gyrus","brain, postcentral gyrus, female, 91 years",NA,"94, C",NA,NA
+FALSE,"91",91,"female","GSM300331","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 91 years",NA,"94, C",NA,NA
+FALSE,"75",75,"male","GSM300332","RNA","entorhinal cortex","brain, entorhinal cortex, male, 75 years",NA,"96, C",NA,NA
+FALSE,"75",75,"male","GSM300333","RNA","hippocampus","brain, hippocampus, male, 75 years",NA,"96, C",NA,NA
+FALSE,"75",75,"male","GSM300335","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 75 years",NA,"96, C",NA,NA
+FALSE,"82",82,"female","GSM300338","RNA","entorhinal cortex","brain, entorhinal cortex, female, 82 years",NA,"98, C",NA,NA
+FALSE,"82",82,"female","GSM300339","RNA","hippocampus","brain, hippocampus, female, 82 years",NA,"98, C",NA,NA
+FALSE,"82",82,"female","GSM300340","RNA","postcentral gyrus","brain, postcentral gyrus, female, 82 years",NA,"98, C",NA,NA
+FALSE,"82",82,"female","GSM300341","RNA","superior frontal gyrus","brain, superior frontal gyrus, female, 82 years",NA,"98, C",NA,NA
+FALSE,"66",66,"male","GSM318840","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 66 years",NA,"63, C",NA,NA
+FALSE,"80",80,"male","GSM350078","RNA","superior frontal gyrus","brain, superior frontal gyrus, male, 80 years",NA,"15, C",NA,NA
+TRUE,"76",76,"female","GSM1176196","RNA","entorhinal cortex","entorhinal cortex_female_AD","V",NA,"3","3,3"
+TRUE,"86",86,"female","GSM1176197","RNA","entorhinal cortex","entorhinal cortex_female_AD","VI",NA,"9","4,4"
+TRUE,"82",82,"female","GSM1176198","RNA","entorhinal cortex","entorhinal cortex_female_AD","VI",NA,"0","3,4"
+TRUE,"85",85,"female","GSM1176199","RNA","entorhinal cortex","entorhinal cortex_female_AD","IV",NA,"26","3,4"
+TRUE,"90",90,"female","GSM1176200","RNA","entorhinal cortex","entorhinal cortex_female_AD","IV",NA,"17","3,4"
+TRUE,"90",90,"female","GSM1176201","RNA","entorhinal cortex","entorhinal cortex_female_AD","V",NA,"20","3,4"
+TRUE,"90",90,"female","GSM1176202","RNA","entorhinal cortex","entorhinal cortex_female_AD","III",NA,"no info","4,4"
+TRUE,"91",91,"female","GSM1176203","RNA","entorhinal cortex","entorhinal cortex_female_AD","V-VI",NA,"11","4,4"
+TRUE,"76",76,"male","GSM1176204","RNA","entorhinal cortex","entorhinal cortex_male_AD","III",NA,"no info","4,4"
+TRUE,"85",85,"male","GSM1176205","RNA","entorhinal cortex","entorhinal cortex_male_AD","III",NA,"22","3,3"
+TRUE,"85",85,"male","GSM1176206","RNA","entorhinal cortex","entorhinal cortex_male_AD","II",NA,"no info","3,4"
+TRUE,"86",86,"male","GSM1176207","RNA","entorhinal cortex","entorhinal cortex_male_AD","IV",NA,"19","3,3"
+TRUE,"87",87,"male","GSM1176208","RNA","entorhinal cortex","entorhinal cortex_male_AD","V",NA,"12","3,4"
+TRUE,"94",94,"male","GSM1176209","RNA","entorhinal cortex","entorhinal cortex_male_AD","VI",NA,"15","3,3"
+TRUE,"94",94,"male","GSM1176210","RNA","entorhinal cortex","entorhinal cortex_male_AD","IV",NA,"no info","3,3"
+TRUE,"60",60,"female","GSM1176211","RNA","hippocampus","hippocampus_female_AD","VI",NA,"12","3,4"
+TRUE,"74",74,"female","GSM1176212","RNA","hippocampus","hippocampus_female_AD","VI",NA,"17","2,4"
+TRUE,"76",76,"female","GSM1176213","RNA","hippocampus","hippocampus_female_AD","V",NA,"3","3,3"
+TRUE,"79",79,"female","GSM1176214","RNA","hippocampus","hippocampus_female_AD","VI",NA,"0","3,4"
+TRUE,"86",86,"female","GSM1176215","RNA","hippocampus","hippocampus_female_AD","VI",NA,"9","4,4"
+TRUE,"85",85,"female","GSM1176216","RNA","hippocampus","hippocampus_female_AD","IV",NA,"26","3,4"
+TRUE,"90",90,"female","GSM1176217","RNA","hippocampus","hippocampus_female_AD","VI",NA,"12","3,4"
+TRUE,"90",90,"female","GSM1176218","RNA","hippocampus","hippocampus_female_AD","IV",NA,"17","3,4"
+TRUE,"90",90,"female","GSM1176219","RNA","hippocampus","hippocampus_female_AD","III",NA,"no info","4,4"
+TRUE,"91",91,"female","GSM1176220","RNA","hippocampus","hippocampus_female_AD","V-VI",NA,"11","4,4"
+TRUE,"76",76,"male","GSM1176221","RNA","hippocampus","hippocampus_male_AD","V",NA,"0","4,4"
+TRUE,"76",76,"male","GSM1176222","RNA","hippocampus","hippocampus_male_AD","III",NA,"no info","4,4"
+TRUE,"79",79,"male","GSM1176223","RNA","hippocampus","hippocampus_male_AD","VI",NA,"6","3,4"
+TRUE,"80",80,"male","GSM1176224","RNA","hippocampus","hippocampus_male_AD","no info",NA,"23","3,3"
+TRUE,"85",85,"male","GSM1176225","RNA","hippocampus","hippocampus_male_AD","III",NA,"22","3,3"
+TRUE,"86",86,"male","GSM1176226","RNA","hippocampus","hippocampus_male_AD","IV",NA,"19","3,3"
+TRUE,"87",87,"male","GSM1176227","RNA","hippocampus","hippocampus_male_AD","V",NA,"12","3,4"
+TRUE,"94",94,"male","GSM1176228","RNA","hippocampus","hippocampus_male_AD","VI",NA,"15","3,3"
+TRUE,"94",94,"male","GSM1176229","RNA","hippocampus","hippocampus_male_AD","IV",NA,"no info","3,3"
+TRUE,"60",60,"female","GSM1176230","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"12","3,4"
+TRUE,"74",74,"female","GSM1176231","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"17","2,4"
+TRUE,"76",76,"female","GSM1176232","RNA","post-central gyrus","post-central gyrus_female_AD","V",NA,"3","3,3"
+TRUE,"86",86,"female","GSM1176233","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"9","4,4"
+TRUE,"82",82,"female","GSM1176234","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"4","3,4"
+TRUE,"82",82,"female","GSM1176235","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"0","3,4"
+TRUE,"85",85,"female","GSM1176236","RNA","post-central gyrus","post-central gyrus_female_AD","IV",NA,"26","3,4"
+TRUE,"85",85,"female","GSM1176237","RNA","post-central gyrus","post-central gyrus_female_AD","V",NA,"no info","3,3"
+TRUE,"90",90,"female","GSM1176238","RNA","post-central gyrus","post-central gyrus_female_AD","VI",NA,"12","3,4"
+TRUE,"90",90,"female","GSM1176239","RNA","post-central gyrus","post-central gyrus_female_AD","IV",NA,"17","3,4"
+TRUE,"90",90,"female","GSM1176240","RNA","post-central gyrus","post-central gyrus_female_AD","V",NA,"20","3,4"
+TRUE,"90",90,"female","GSM1176241","RNA","post-central gyrus","post-central gyrus_female_AD","III",NA,"no info","4,4"
+TRUE,"91",91,"female","GSM1176242","RNA","post-central gyrus","post-central gyrus_female_AD","V-VI",NA,"11","4,4"
+TRUE,"94",94,"female","GSM1176243","RNA","post-central gyrus","post-central gyrus_female_AD","I",NA,"no info","3,3"
+TRUE,"95",95,"female","GSM1176244","RNA","post-central gyrus","post-central gyrus_female_AD","no info",NA,"no info","3,3"
+TRUE,"76",76,"male","GSM1176245","RNA","post-central gyrus","post-central gyrus_male_AD","V",NA,"0","4,4"
+TRUE,"76",76,"male","GSM1176246","RNA","post-central gyrus","post-central gyrus_male_AD","III",NA,"no info","4,4"
+TRUE,"79",79,"male","GSM1176247","RNA","post-central gyrus","post-central gyrus_male_AD","VI",NA,"6","3,4"
+TRUE,"85",85,"male","GSM1176248","RNA","post-central gyrus","post-central gyrus_male_AD","III",NA,"22","3,3"
+TRUE,"85",85,"male","GSM1176249","RNA","post-central gyrus","post-central gyrus_male_AD","II",NA,"no info","3,4"
+TRUE,"86",86,"male","GSM1176250","RNA","post-central gyrus","post-central gyrus_male_AD","IV",NA,"19","3,3"
+TRUE,"87",87,"male","GSM1176251","RNA","post-central gyrus","post-central gyrus_male_AD","V",NA,"12","3,4"
+TRUE,"94",94,"male","GSM1176252","RNA","post-central gyrus","post-central gyrus_male_AD","IV",NA,"18","3,4"
+TRUE,"94",94,"male","GSM1176253","RNA","post-central gyrus","post-central gyrus_male_AD","VI",NA,"15","3,3"
+TRUE,"94",94,"male","GSM1176254","RNA","post-central gyrus","post-central gyrus_male_AD","IV",NA,"no info","3,3"
+TRUE,"74",74,"female","GSM1176255","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","VI",NA,"17","2,4"
+TRUE,"76",76,"female","GSM1176256","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","V",NA,"3","3,3"
+TRUE,"86",86,"female","GSM1176257","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","VI",NA,"9","4,4"
+TRUE,"82",82,"female","GSM1176258","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","VI",NA,"0","3,4"
+TRUE,"85",85,"female","GSM1176259","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","IV",NA,"26","3,4"
+TRUE,"85",85,"female","GSM1176260","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","V",NA,"no info","3,3"
+TRUE,"88",88,"female","GSM1176261","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","IV",NA,"27","3,4"
+TRUE,"90",90,"female","GSM1176262","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","VI",NA,"12","3,4"
+TRUE,"90",90,"female","GSM1176263","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","IV",NA,"17","3,4"
+TRUE,"90",90,"female","GSM1176264","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","V",NA,"20","3,4"
+TRUE,"90",90,"female","GSM1176265","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","III",NA,"no info","4,4"
+TRUE,"91",91,"female","GSM1176266","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","V-VI",NA,"11","4,4"
+TRUE,"94",94,"female","GSM1176267","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","I",NA,"no info","3,3"
+TRUE,"95",95,"female","GSM1176268","RNA","superior frontal gyrus","superior frontal gyrus_female_AD","no info",NA,"no info","3,3"
+TRUE,"76",76,"male","GSM1176269","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","V",NA,"0","4,4"
+TRUE,"85",85,"male","GSM1176270","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","III",NA,"22","3,3"
+TRUE,"85",85,"male","GSM1176271","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","II",NA,"no info","3,4"
+TRUE,"86",86,"male","GSM1176272","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","IV",NA,"19","3,3"
+TRUE,"94",94,"male","GSM1176273","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","IV",NA,"18","3,4"
+TRUE,"94",94,"male","GSM1176274","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","VI",NA,"15","3,3"
+TRUE,"94",94,"male","GSM1176275","RNA","superior frontal gyrus","superior frontal gyrus_male_AD","IV",NA,"no info","3,3"
